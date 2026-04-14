@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Favoritos - ML</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Lista de favoritados Mercado Livre</h1>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Adicionar Novo Favorito</h2>
+            <form id="form-produto">
+                <div class="input-group">
+                    <label for="link">Link do Produto (Mercado Livre):</label>
+                    <input type="url" id="link" name="link" required placeholder="https://produto.mercadolivre.com.br/...">
+                </div>
+                <button type="submit">Salvar nos Favoritos</button>
+            </form>
+            <div id="mensagem-form" class="mensagem"></div>
+        </section>
+
+        <section class="produtos-section">
+            <h2>Produtos Salvos</h2>
+            <div id="loading" class="loading">Carregando seus favoritos...</div>
+            <div id="grid-produtos" class="grid-produtos">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
